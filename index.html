@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="print.css" media="print">
+    <title>Resume Builder</title>
+</head>
+<body>
+    <div id="head">
+        <h1>Resume Builder</h1>
+    </div>
+    <div id="main">
+        <form class="form">
+            <h2>Enter the following details below(All are required)</h2>
+            <div class="input">
+                <div class="name">
+                    <h3>Enter your Full Name :</h3>
+                    <input required type="text" id="NameInput" placeholder="Name">
+                </div>
+                <br>
+                <div class="line1"></div>
+                <br>
+                <div id="contact">
+                    <h3>Enter your Contact Details :</h3>
+                    <div class="details1">
+                        <h5>Mobile number 1:</h5>
+                        <input required type="text" id="Mobileinput" placeholder="Mobile number">
+                        <button class="details1">+ Add Number</button>
+                    </div>
+                    <div class="details1">
+                        <h5>Email :</h5>
+                        <input required type="email" id="Emailinput" placeholder="Email">
+                    </div>
+                    <div class="details1">
+                        <h5>City :</h5>
+                        <input required type="text" id="cityinput" placeholder="City">
+                    </div>
+                    <div class="details1">
+                        <h5>Linkedin Url :</h5>
+                        <input required type="url" id="linkedinput" placeholder="Linkedin Url">
+                    </div>
+                    <div class="details1">
+                        <h5>Github Url :</h5>
+                        <input required type="url" id="githubinput" placeholder="Github Url">
+                    </div>
+                </div>
+                <br>
+                <div class="line1"></div>
+                <br>
+                <div class="Education">
+                    <h3>Enter your Educational Qualifications :</h3>
+                    <div class="details1">
+                        <h5>Institute :</h5>
+                        <input required type="text" id="instituteinput" placeholder="Institute Name">
+                    </div>
+                    <div class="details1">
+                        <h5>Course :</h5>
+                        <input required type="text" id="courseinput" placeholder="Course">
+                    </div>
+                    <div class="details1">
+                        <h5>Year :</h5>
+                        <input required type="text" id="yearinput" placeholder="Year">
+                    </div>
+                    <div class="details1">
+                        <h5>CGPA/Percentage :</h5>
+                        <input required type="text" id="cgpainput" placeholder="CGPA">
+                    </div>
+                    <button class="details1">+ Add Institute</button>
+                </div>
+                <br>
+                <div class="line1"></div>
+                <br>
+                <div class="Skills">
+                    <h3>Skills :</h3>
+                    <div class="details1">
+                        <h5>Core Skills :</h5>
+                        <textarea required name="Coreskills" id="Cskills" placeholder="eg. Marketing,Accounting,Design"></textarea>
+                    </div>
+                    <div class="details1">
+                        <h5> Tools/Software known:</h5>
+                        <textarea required name="tools" id="tools" placeholder="eg. Git,Excel,etc."></textarea>
+                    </div>
+                    <div class="details1">
+                        <h5>Languages known :</h5>
+                        <input required type="text" id="langinput" placeholder="eg. English,hindi,etc.">
+                    </div>
+                    <div class="details1">
+                        <h5>Soft Skills :</h5>
+                        <input required type="text" id="sskillsinput" placeholder="eg. Communications, Teamwork">
+                    </div>
+                    <button class="details1">+ Add Skills</button>
+                </div>
+                <br>
+                <div class="line1"></div>
+                <br>
+                <div class="Projects">
+                    <h3>Projects :</h3>
+                    <div class="details1">
+                        <h5>Project Name :</h5>
+                        <input required type="text" id="pnameinput" placeholder="Project Name">
+                    </div>
+                    <div class="details1">
+                        <h5>Project Description :</h5>
+                        <input required type="text" id="pdesinput" placeholder="Project Description">
+                    </div>
+                    <div class="details1">
+                        <h5>Technologies Used :</h5>
+                        <input required type="text" id="techinput" placeholder="Used Technologies">
+                    </div>
+                    <div class="details1">
+                        <h5>Project Live Link :</h5>
+                        <input type="url" id="livelinkinput" placeholder="Project Link">
+                    </div>
+                    <div class="details1">
+                        <h5>Github Link :</h5>
+                        <input type="url" id="gitinput" placeholder="Github repo Link">
+                    </div>
+                    <button class="details1">+ Add Project</button>
+                </div>
+                <br>
+                <div class="line1"></div>
+                <br>
+                <div id="Experience">
+                    <h3>Experience / Internships:</h3>
+                    <div class="details1">
+                        <h5>Organization / Company Name :</h5>
+                        <input type="text" id="companyinput" placeholder="Organization">
+                    </div>
+                    <div class="details1">
+                        <h5>Job Title / Role :</h5>
+                        <input type="text" id="roleinput" placeholder="Job title">
+                    </div>
+                    <div class="details1">
+                        <h5>Employment Type :</h5>
+                        <input type="text" id="Employementtype" placeholder="Internship, Full-time, Part-Time, Freelance, Remote">
+                    </div>
+                    <div class="details1">
+                        <h5>Location :</h5>
+                        <input required type="text" id="locationinput" placeholder="Location">
+                    </div>
+                    <div class="details1">
+                        <h5>Start Date :</h5>
+                        <input required type="text" id="startinput" placeholder="eg. 26/02/2026">
+                    </div>
+                    
+                    <div class="details1">
+                        <h5>End Date :</h5>
+                        <input required type="text" id="endinput" placeholder="eg. 26/08/2026">
+                    </div>
+                    <div class="details1">
+                        <h5>Currently working here :</h5>
+                        <input type="checkbox" id="currentlyworking">
+                    </div>
+                    <div class="details1">
+                        <h5>Work Description</h5>
+                        <textarea name="Resp" id="Resp" placeholder="Work Desccription"></textarea>
+                    </div>
+                    <button class="details1">+ Add Experience</button>
+                </div>
+            </div>
+            
+        </form>
+        <div class="Resumetemplate">
+            <div id="template1" >
+                <h2 class="bold NameOutput">Name</h2>
+                <div id="PerDet">
+                    <h4 id="email">Email</h4>
+                    <br>
+                    <hr class="line2">
+                    <h4 id="city">City</h4>
+                    <br>
+                    <hr class="line2">
+                    <h4 id="number">Mobile Number</h4>
+                    <br>
+                    <hr class="line2">
+                    <a href="" id="gitoutput">Github</a>
+                    <br>
+                    <hr class="line2">
+                    <a href="" id="linkedinoutput">Linkedin</a>
+                </div>
+                <br>
+                <h3 class="bold">Education</h3>
+                <div class="line1"></div>
+                <div id="Edu">
+                    <div class="inst">
+                        <div id="part1">
+                            <h3 id="instname">Institute Name</h3>
+                            <h4 id="crse">Course</h4>
+                        </div>
+                        <div id="part2">
+                            <h4 id="yearoutput">Year</h4>
+                            <h4 id="cgpaoutput"><b>CGPA/Percentage</b></h4>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <h3 class="bold">Skills</h3>
+                <div class="line1"></div>
+                <div id="Skills">
+                    <h4 id="corski">Core Skills :</h4>
+                    <h4 id="tools">Tools/Software known :</h4>
+                    <h4 id="lang">Languages Known:</h4>
+                    <h4 id="soft">Soft Skills :</h4>
+                </div>
+                <br>
+                <h3 class="bold">Projects</h3>
+                <div class="line1"></div>
+                <div id="Projects">
+                    <div id="pname">
+                        <strong><h3 id="pnameoutput" class="bold">Project name</h3></strong>
+                    </div>
+                    <div id="pdetails">
+                        <h4 id="techuse">Technologies used</h4>
+                        <h4 id="descrp">Project Description</h4>
+                        <a href="" id="gitoutput">Project Github link</a>
+                        <br>
+                        <a href="" id="liveoutput">Project Live Link</a>
+                    </div>
+                </div>
+                <br>
+                <h3 class="bold">Work Experience/Internships</h3>
+                <div class="line1"></div>
+                <div id="exp">
+                    <div id="up">
+                        <div id="part1">
+                            <h3 id="Cnameoutput">Company Name</h3>
+                            <h5 id="roleoutput">Job title</h5>
+                            <h5 id="etypeoutput">Employment Type</h5>
+                        </div>
+                        <div id="part2">
+                            <h5 id="stendoutput">start date - end date</h5>
+                            <h5 id="checkboxoutput">currently working</h5>
+                        </div>
+                    </div>
+                    <br>
+                    <div id="bottom">
+                        <h4 id="workdesoutput">Work Description</h4>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <div id="template2" hidden>
+                <div id="personaldetail">
+                    <div id="p1">
+                        <h2 class="bold NameOutput">Name</h2>
+                        <a href="" id="linkedinoutput">Linkedin</a>
+                    </div>
+                </div>
+                <br>
+                <div id="Maindetails">
+                    <div id="left">
+                        <div id="cont">
+                            <h3 class="bold">CONTACT</h3>
+                            <h4 id="number">Mobile Number</h4>
+                            <h5 id="email">Email</h5>
+                            <h4 id="city">City</h4>
+                            <a href="" id="gitoutput">Github</a>
+                        </div>
+                        <br>
+                        <div class="line1"></div>
+                        <br>
+                        <div id="ed">
+                            <h3 class="bold">EDUCATION</h3>
+                            <h4 id="instname">Institute Name</h4>
+                            <h4 id="crse">course name</h4>
+                            <h4 id="cgpaoutput">Cgpa</h4>
+                            <h4 id="yearoutput">passout year</h4>                       
+                        </div>
+                    </div>
+                    <div id="right">
+                        <div id="Work Experience">
+                            <h3 class="bold">WORK EXPERIENCE</h3>
+                            <h4 class="bold" id="Cnameoutput">Company name</h4>
+                            <h5 id="roleoutput">Job Title</h5>
+                            <h5 id="etypeoutput">Employment Type</h5>
+                            <h5 id="stendoutput">start - end</h5>
+                            <br>
+                            <h4>Job description</h4>
+                        </div>
+                        <br>
+                        <div class="line1"></div>
+                        <br>
+                        <div id="Skills">
+                            <h3 class="bold">SKILLS</h3>
+                            <h4 id="corski">Core skills</h4>
+                            <h4 id="tools">Tools/Software known</h4>
+                            <h4 id="lang">Languages Known</h4>
+                            <h4 id="soft">soft skills</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <br><br>
+            <div id="change">
+                <label>Accent Color: </label>
+                <input type="color" id="accentcolor">
+                <br><br>
+                <label>Font: </label>
+                <select id="fontselect">
+                    <option value="Arial, Helvetica, sans-serif">Arial</option>
+                    <option value="Georgia, serif">Georgia</option>
+                    <option value="'Times New Roman', serif">Times New Roman</option>
+                    <option value="Verdana, sans-serif">Verdana</option>
+                    <option value="'Courier New', monospace">Courier New</option>
+                </select>
+                <label>Font Size: </label>
+                <select id="fontsizeselect">
+                    <option value="14px">Small</option>
+                    <option value="16px" selected>Medium</option>
+                    <option value="18px">Large</option>
+                </select>
+                <br><br>
+                <button id="templatechange">Change Template</button>
+                <br><br>
+                <button id="downloadpdf">Download PDF</button>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+    
+</body>
+</html>

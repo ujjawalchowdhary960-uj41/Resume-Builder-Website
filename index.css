@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+body{
+    background: #0f172a;
+}
+#head{
+    padding: 15px 0;
+}
+#head h1{
+    color: #f8fafc;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+h1{
+    font: size 50px;
+    text-align: center;
+}
+h2{
+    padding: 10px;
+    font-size: 30px;
+}
+.form{
+    padding: 0 20px;
+    margin: 15px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #f1f5f9, #dbeafe);
+    outline: 2px solid black;
+}
+.input{
+    padding: 30px;
+    width: 100%;
+    margin-bottom:30px;
+}
+.details1{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.name{
+    display: flex;
+}
+#contact{
+    display: flex;
+    flex-direction: column;
+}
+.form input[type="text"],
+.form input[type="email"],
+.form input[type="url"],
+.form textarea{
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #94a3b8;
+    font-size: 14px;
+}
+textarea{
+    height: 50px;
+    width: 500px;
+    max-width: 100%;
+}
+#Submit{
+    display: flex;
+    justify-content: flex-end;
+    padding-right:  20px;;
+}
+#Submit input{
+    color: green;
+    background-color: lightgreen;
+}
+#template1{
+    background-color: whitesmoke;
+    outline:2px solid black;
+}
+#template1{
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, #ffffff, #e2ebf5);
+}
+#template1 h2{
+    text-align: center;
+}
+#PerDet{
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    background-color: whitesmoke;
+}
+.line1{
+    border-top: 2px solid black;
+    margin: 0 10px;
+}
+.line2{
+    border: none;
+    height: 20px;
+    border-top: 20px solid black;
+    margin: 0px 2px;
+}
+.inst{
+    display: flex;
+    justify-content: space-between;
+}
+.inst #part2{
+    text-align: right;
+}
+.bold{
+    font-weight: 900 !important;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#up{
+    display: flex;
+    justify-content: space-between;
+}
+#up #part2{
+    text-align: right;
+}
+.Resumetemplate{
+    width: 50%;
+    margin: 15px 15px 15px 0;
+    padding: 0 10px;
+}
+#template1 a,
+#template2 a{
+    color: #2563eb;
+    text-decoration: none;
+}
+#template2 {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, #e2e8f0, #cbd5e1);
+}
+.hidden {
+    display: none;
+}
+#personaldetail #p1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#personaldetail #p1 h2 {
+    margin-bottom: 5px;
+    font-size: 40px;
+}
+#Maindetails{
+    display: flex;
+}
+#left{
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, #d6e2f0, #b5c6dc);
+    width: 30%;
+    padding: 0 10px;
+}
+#right{
+    display: flex;
+    flex-direction: column;
+    padding: 0 10px;
+    background: linear-gradient(180deg, #f8fafc, #e2e8f0);
+    width: 70%;
+}
+#change{
+    text-align: center;
+}
+#change label{
+    color: #f8fafc;
+}
+
+@media (max-width: 768px) {
+    #main {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .form {
+        width: calc(100% - 20px);
+        margin: 10px;
+        padding: 0 10px;
+    }
+
+    .input {
+        padding: 10px;
+        margin-bottom: 15px;
+    }
+
+    .details1,
+    .name {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .details1 input,
+    textarea {
+        width: 100%;
+    }
+
+    .Resumetemplate {
+        width: 100%;
+        padding: 10px;
+    }
+
+    #PerDet {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    #Maindetails {
+        flex-direction: column;
+    }
+
+    #left,
+    #right {
+        width: 100%;
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+
+
+

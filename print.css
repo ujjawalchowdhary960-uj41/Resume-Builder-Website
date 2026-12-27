@@ -1,0 +1,41 @@
+@page {
+    size: A4;
+    margin: 10mm;
+}
+
+#head,
+.form,
+#change {
+    display: none !important;
+}
+
+html,
+body {
+    height: auto;
+    background: white;
+}
+
+#main {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.Resumetemplate {
+    width: 100%;
+    padding: 0;
+}
+
+#template1[hidden],
+#template2[hidden] {
+    display: none !important;
+}
+
+#template1,
+#template2 {
+    width: 100%;
+    min-height: 273mm;
+    border: 2px solid black;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
